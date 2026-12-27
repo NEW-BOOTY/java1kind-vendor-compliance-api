@@ -1,0 +1,13 @@
+{
+  "domain_id": "vendor_compliance",
+  "output_dir": "/Volumes/INTELLECTUAL-PROPERTY/*Mini-api/products/vendor_compliance",
+  "source_lines": 343,
+  "content_hash": "32fa92a29b03b9298ebfecc68af930823b6f4d6c2674f9ee1883ec827c2bc880",
+  "operations": 8,
+  "entities": 2,
+  "generation_method": "DETERMINISTIC_SPEC_COMPILER",
+  "status": "GENERATED",
+  "syntax_check": "PASS",
+  "manufacturing_duration_seconds": 1.43,
+  "manufactured_at": "2026-11-25T12:14:42.565067+00:00"
+}

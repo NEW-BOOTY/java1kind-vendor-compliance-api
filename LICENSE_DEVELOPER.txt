@@ -1,0 +1,44 @@
+JAVA1KIND™ Vendor Compliance API
+DEVELOPER LICENSE AGREEMENT
+
+Copyright © Devin B. Royal. All Rights Reserved.
+JAVA1KIND™ is a trademark of Devin B. Royal.
+
+LICENSE GRANT
+
+Subject to payment of the applicable license fee ($147) and full compliance
+with these terms, Devin B. Royal ("Licensor") grants you a non-exclusive,
+non-transferable license to use this software for development, evaluation, testing, and internal prototyping only. Production deployment, commercial use, and redistribution are not permitted under this license.
+
+RESTRICTIONS
+
+You may not:
+1. Remove or obscure any copyright, trademark, or attribution notice.
+2. Claim authorship or ownership of any original component of this software.
+3. Sublicense, transfer, resell, or assign your license rights.
+4. Use JAVA1KIND™ trademarks without prior written permission.
+5. Use this software to build a competing API manufacturing or generation product.
+
+INTELLECTUAL PROPERTY
+
+All intellectual property rights in this software, including the domain-specific
+business logic, cryptographic architecture, and compilation methodology, remain
+exclusively with Devin B. Royal. This license does not transfer any ownership rights.
+
+DISCLAIMER
+
+THIS SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND. THE LICENSOR
+MAKES NO WARRANTIES REGARDING FITNESS FOR A PARTICULAR PURPOSE, SECURITY,
+REGULATORY COMPLIANCE, OR UNINTERRUPTED OPERATION.
+
+This software has not been independently audited for regulatory compliance.
+It does not constitute legal, financial, or medical advice.
+
+GOVERNING LAW
+
+This agreement is governed by the laws of the applicable jurisdiction of Devin B. Royal.
+
+For enterprise licensing, OEM licensing, or acquisition inquiries:
+Contact: Devin B. Royal — JAVA1KIND™
+
+Copyright © Devin B. Royal. All Rights Reserved.

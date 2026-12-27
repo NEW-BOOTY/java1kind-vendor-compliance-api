@@ -1,0 +1,40 @@
+{
+  "domain_id": "vendor_compliance",
+  "version": "1.0.0",
+  "title": "Vendor Compliance Monitoring API",
+  "business_purpose": "Register vendors, track compliance documents, detect expirations, enforce required document policies, classify risk, and generate compliance evidence.",
+  "operations": [
+    "register_vendor",
+    "submit_document",
+    "check_compliance",
+    "list_expiring_documents",
+    "get_vendor",
+    "suspend_vendor",
+    "list_vendors",
+    "compliance_report"
+  ],
+  "entities": [
+    "Vendor",
+    "VendorDocument"
+  ],
+  "business_invariants": [
+    "compliance_score = 100 - 10*expired - 5*expiring_soon (0-100)",
+    "expiry_date must be after issue_date",
+    "terminated vendors cannot receive new documents",
+    "tenant isolation enforced"
+  ],
+  "acceptance_criteria": [
+    "Register vendor -> compliance_score=100",
+    "Submit expired doc -> status=expired",
+    "check_compliance with expired doc -> compliant=False",
+    "list_expiring_documents -> docs expiring in <= 30 days",
+    "compliance_score decrements 10 per expired doc",
+    "Suspend active vendor -> status=suspended"
+  ],
+  "generation_method": "DETERMINISTIC_SPEC_COMPILER",
+  "compiler_version": "1.0.0",
+  "content_hash": "32fa92a29b03b9298ebfecc68af930823b6f4d6c2674f9ee1883ec827c2bc880",
+  "generated_at": "2026-11-25T12:14:41.143366+00:00",
+  "uniqueness_classification": "FUNCTIONALLY_DISTINCT",
+  "copyright": "Copyright \u00a9 Devin B. Royal. All Rights Reserved."
+}
